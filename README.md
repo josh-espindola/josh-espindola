@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Joshua 👋
 
-<!--
-**josh-espindola/josh-espindola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I've spent most of my life inside online worlds.
+Now I'm learning to build them.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+A real-time multiplayer infrastructure built from scratch.
+Authenticated websockets, synchronized movement, real time text chat.
+
+Not a game yet — the foundation of one.
+
+More features soon.
+
+Stack: Node.js · Express · Socket.io · MongoDB · Canvas API · JWT
+
+---
+
+## Background
+
+- Mechanical engineering (6 years) — systems thinking,
+  applied math, problem decomposition
+- Explored Unity — game loops, state machines, architecture
+- I break things to understand them. Always have.
+
+---
+
+## Currently
+📍 La Serena, Chile  
+📖 Going deep on fundamentals  
+🔍 Open to part-time or remote opportunities
